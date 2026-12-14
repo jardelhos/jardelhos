@@ -19,7 +19,7 @@ Formado em Análise e Desenvolvimento de Sistemas, com experiência em atendimen
 ## Projetos em destaque
 
 - **Loja de confeitaria(https://github.com/jardelhos/projeto-toguchi)**: Projeto de loja virtual para uma confeitaria
-- **[Seriviços de arquitetura] https://github.com/jardelhos/Kenea-arquitetura**: Site para divulgação de serviços de arquiteta
+- **[Seriviços de arquitetura] https://kenea-arquitetura.vercel.app**: Site para divulgação de serviços de arquiteta
 - **Site de serviços de empresa de software(https://jardelhos.github.io/Tech-Software)**: Projeto de conclusão da matéria de programação do Curso Técnico de Informática
 - **[Em breve]** Sistema de chamados full stack (React, Node.js e PostgreSQL), inspirado na minha experiência com suporte técnico
 
