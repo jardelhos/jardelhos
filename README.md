@@ -18,10 +18,10 @@ Formado em Análise e Desenvolvimento de Sistemas, com experiência em atendimen
 
 ## Projetos em destaque
 
-- **Loja de confeitaria(https://docesbycanuchi.vercel.app/)**: Projeto de loja virtual para uma confeitaria
-- **[Seriviços de arquitetura] https://kenea-arquitetura.vercel.app**: Site para divulgação de serviços de arquiteta
-- **Site de serviços de empresa de software(https://jardelhos.github.io/Tech-Software)**: Projeto de conclusão da matéria de programação do Curso Técnico de Informática
-- **[Em breve]** Sistema de chamados full stack (React, Node.js e PostgreSQL), inspirado na minha experiência com suporte técnico
+- **Doces by Canuchi https://docesbycanuchi.vercel.app **: Projeto de loja virtual para uma confeitaria
+- **Kenea Arquiteta https://kenea-arquitetura.vercel.app**: Site para divulgação de serviços de arquiteta
+- **Tech Software https://jardelhos.github.io/Tech-Software**: Projeto de conclusão da matéria de programação do Curso Técnico de Informática
+- **Em breve** Sistema de chamados full stack (React, Node.js e PostgreSQL), inspirado na minha experiência com suporte técnico
 
 ## Contato
 
