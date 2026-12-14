@@ -25,7 +25,7 @@ Formado em Análise e Desenvolvimento de Sistemas, com experiência em atendimen
 
 ## Contato
 
-- LinkedIn: (https://www.linkedin.com/in/jardel-h/)
+- LinkedIn: https://www.linkedin.com/in/jardel-h/
 - E-mail: jardel-h@hotmail.com
 
 <!--
